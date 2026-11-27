@@ -1,0 +1,131 @@
+{
+  "status": "inventory_only",
+  "target_version": "0.1.0-alpha",
+  "sources": [
+    {
+      "name": "nikway-enterprise-platform",
+      "url": "https://github.com/alikhosravi90/nikway-enterprise-platform.git",
+      "default_branch": "main",
+      "visibility": "private",
+      "size_kib": 18450
+    },
+    {
+      "name": "nikway-mcp-ecosystem",
+      "url": "https://github.com/alikhosravi90/nikway-mcp-ecosystem.git",
+      "default_branch": "main",
+      "visibility": "private",
+      "size_kib": 22317
+    },
+    {
+      "name": "independent-platform",
+      "url": "https://github.com/alikhosravi90/independent-platform.git",
+      "default_branch": "main",
+      "visibility": "private",
+      "size_kib": 166
+    },
+    {
+      "name": "iLean",
+      "url": "https://github.com/alikhosravi90/iLean.git",
+      "default_branch": "main",
+      "visibility": "private",
+      "size_kib": 133
+    },
+    {
+      "name": "Nikway",
+      "url": "https://github.com/alikhosravi90/Nikway.git",
+      "default_branch": "main",
+      "visibility": "public",
+      "size_kib": 127
+    },
+    {
+      "name": "sara-wellbeing",
+      "url": "https://github.com/alikhosravi90/sara-wellbeing.git",
+      "default_branch": "main",
+      "visibility": "public",
+      "size_kib": 20
+    },
+    {
+      "name": "nikway-vnx2-development",
+      "url": "https://github.com/alikhosravi90/nikway-vnx2-development.git",
+      "default_branch": "main",
+      "visibility": "public",
+      "size_kib": 97
+    },
+    {
+      "name": "shahrak-farda",
+      "url": "https://github.com/alikhosravi90/shahrak-farda.git",
+      "default_branch": "main",
+      "visibility": "private",
+      "size_kib": 1440
+    },
+    {
+      "name": "Hamasaye",
+      "url": "https://github.com/alikhosravi90/Hamasaye.git",
+      "default_branch": "main",
+      "visibility": "public",
+      "size_kib": 11
+    },
+    {
+      "name": "turbo-ea",
+      "url": "https://github.com/alikhosravi90/turbo-ea.git",
+      "default_branch": "main",
+      "visibility": "public",
+      "size_kib": 933574
+    },
+    {
+      "name": "jeweler-pro",
+      "url": "https://github.com/alikhosravi90/jeweler-pro.git",
+      "default_branch": "main",
+      "visibility": "public",
+      "size_kib": 2427
+    },
+    {
+      "name": "digibiz",
+      "url": "https://github.com/alikhosravi90/digibiz.git",
+      "default_branch": "main",
+      "visibility": "private",
+      "size_kib": 10156
+    },
+    {
+      "name": "anagement-consulting-lab",
+      "url": "https://github.com/alikhosravi90/anagement-consulting-lab.git",
+      "default_branch": "main",
+      "visibility": "private",
+      "size_kib": 40
+    },
+    {
+      "name": "Aliram",
+      "url": "https://github.com/alikhosravi90/Aliram.git",
+      "default_branch": "main",
+      "visibility": "private",
+      "size_kib": 163
+    },
+    {
+      "name": "Nikway-Academy",
+      "url": "https://github.com/alikhosravi90/Nikway-Academy.git",
+      "default_branch": "main",
+      "visibility": "public",
+      "size_kib": 1151
+    },
+    {
+      "name": "Nikway-OS",
+      "url": "https://github.com/alikhosravi90/Nikway-OS.git",
+      "default_branch": "main",
+      "visibility": "private",
+      "size_kib": 42
+    },
+    {
+      "name": "Nikway-core",
+      "url": "https://github.com/alikhosravi90/Nikway-core.git",
+      "default_branch": "main",
+      "visibility": "private",
+      "size_kib": 65
+    }
+  ],
+  "gates": [
+    "secret scan including history",
+    "license review",
+    "import verification",
+    "integration tests"
+  ]
+}
